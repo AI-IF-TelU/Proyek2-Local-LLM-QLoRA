@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Model & training artifacts
+outputs/
+*.gguf
+*.safetensors
+checkpoints/
+unsloth_compiled_cache/
+.deepzora/
